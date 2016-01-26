@@ -10,6 +10,6 @@
 
 
 ```jsx
-<h1><StringEditable key='header' data={data}/></h1>
-<h3><StringEditable key='subhead' data={data}/></h3>
+<h1><StringEditable key='header' data={data} isEdit=true/></h1>
+<h3><StringEditable key='subhead' data={data} isEdit=true/></h3>
 ```
