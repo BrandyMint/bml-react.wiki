@@ -1,4 +1,4 @@
-```
+```jsx
 <StringEditable key='header'>
 <h1>{value}</h1>
 </StringEditable>
@@ -9,7 +9,7 @@
 ```
 
 
-```
+```jsx
 <h1><StringEditable key='header' data={data}/></h1>
 <h3><StringEditable key='subhead' data={data}/></h3>
 ```
