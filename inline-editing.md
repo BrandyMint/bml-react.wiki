@@ -15,5 +15,5 @@
 ```
 
 ```jsx
-<StringEditable fieldName='header' data={data} isEdit=true tagName="h1" className="..."/>
+<StringEditable fieldName='header' data={data} isEdit tagName="h1" className="..."/>
 ```
