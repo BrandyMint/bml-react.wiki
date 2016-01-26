@@ -13,3 +13,7 @@
 <h1><StringEditable key='header' data={data} isEdit=true/></h1>
 <h3><StringEditable key='subhead' data={data} isEdit=true/></h3>
 ```
+
+```jsx
+<StringEditable key='header' data={data} isEdit=true tag="h1" className="..."/>
+```
