@@ -12,3 +12,8 @@ Welcome to the bml-react wiki!
 * Сбор данных из форм (коллекции и их импорт)
 * Авторизация, вспомнить пароль, профиль, команда
 * Подключение виджетов (jivosite, callbackhunter, и тд)
+
+
+Галерея:
+
+* http://webrafter.com/opensource/react-slick
