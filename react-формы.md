@@ -3,4 +3,5 @@
 * https://github.com/erikras/redux-form
 * https://github.com/insin/newforms
 * https://github.com/prometheusresearch/react-forms
+* https://github.com/christianalfoni/formsy-react
 * http://v4-alpha.getbootstrap.com/components/forms/
