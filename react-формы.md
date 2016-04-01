@@ -6,6 +6,7 @@
 * https://github.com/christianalfoni/formsy-react
 * http://v4-alpha.getbootstrap.com/components/forms/
 * механизм работы с input-ами без переопределения- https://github.com/react-component/form
+* mixing со стратегиями- https://github.com/jurassix/react-validation-mixin
 
 ## Схемы
 
