@@ -1,4 +1,4 @@
-* https://github.com/jquense/react-input-message
+* https://github.com/jquense/react-input-message - MessageConnector and MessageTrigger
 * http://jquense.github.io/react-widgets/docs/#/i18n - pickers
 * https://github.com/erikras/redux-form
 * https://github.com/insin/newforms- 471 stars
