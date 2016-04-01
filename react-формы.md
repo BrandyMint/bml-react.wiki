@@ -11,4 +11,4 @@
 ## Схемы
 
 * https://github.com/jquense/react-formal
-* https://github.com/andrewhathaway/Winterfell
+* JSON-based https://github.com/andrewhathaway/Winterfell
