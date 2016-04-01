@@ -13,3 +13,7 @@
 
 * https://github.com/jquense/react-formal
 * JSON-based https://github.com/andrewhathaway/Winterfell
+
+## Асинхронный валидатор
+
+* https://github.com/tmpfs/async-validate
