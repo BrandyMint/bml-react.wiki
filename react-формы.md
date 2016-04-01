@@ -5,6 +5,7 @@
 * https://github.com/prometheusresearch/react-forms
 * https://github.com/christianalfoni/formsy-react
 * http://v4-alpha.getbootstrap.com/components/forms/
+* механизм работы с input-ами без переопределения- https://github.com/react-component/form
 
 ## Схемы
 
