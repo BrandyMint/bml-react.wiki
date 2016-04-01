@@ -2,7 +2,7 @@
 * http://jquense.github.io/react-widgets/docs/#/i18n
 * https://github.com/erikras/redux-form
 * https://github.com/insin/newforms- 471 stars
-* https://github.com/prometheusresearch/react-forms
+* https://github.com/prometheusresearch/react-forms - тоже схема
 * https://github.com/christianalfoni/formsy-react
 * http://v4-alpha.getbootstrap.com/components/forms/
 * механизм работы с input-ами без переопределения- https://github.com/react-component/form - 33 stars
