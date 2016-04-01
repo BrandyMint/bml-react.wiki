@@ -1,5 +1,5 @@
 * https://github.com/jquense/react-input-message
-* http://jquense.github.io/react-widgets/docs/#/i18n
+* http://jquense.github.io/react-widgets/docs/#/i18n - pickers
 * https://github.com/erikras/redux-form
 * https://github.com/insin/newforms- 471 stars
 * https://github.com/prometheusresearch/react-forms - тоже схема
