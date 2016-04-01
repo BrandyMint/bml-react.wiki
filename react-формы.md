@@ -7,6 +7,7 @@
 * http://v4-alpha.getbootstrap.com/components/forms/
 * механизм работы с input-ами без переопределения- https://github.com/react-component/form - 33 stars
 * mixing со стратегиями- https://github.com/jurassix/react-validation-mixin
+* https://github.com/heilhead/react-bootstrap-validation - 41 stars
 
 ## Схемы
 
