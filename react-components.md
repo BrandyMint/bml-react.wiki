@@ -1,3 +1,33 @@
+# Формы
+
+* https://github.com/jquense/react-input-message - MessageConnector and MessageTrigger
+* http://jquense.github.io/react-widgets/docs/#/i18n - pickers
+* https://github.com/erikras/redux-form
+* https://github.com/insin/newforms- 471 stars
+* https://github.com/prometheusresearch/react-forms - тоже схема
+* https://github.com/christianalfoni/formsy-react
+* http://v4-alpha.getbootstrap.com/components/forms/
+* механизм работы с input-ами без переопределения- https://github.com/react-component/form - 33 stars
+* mixing со стратегиями- https://github.com/jurassix/react-validation-mixin
+* https://github.com/heilhead/react-bootstrap-validation - 41 stars
+
+## Схемы
+
+* https://github.com/jquense/react-formal
+* JSON-based https://github.com/andrewhathaway/Winterfell
+
+## Валидаторы
+
+* https://github.com/tmpfs/async-validate
+* https://github.com/chriso/validator.js
+
+## mask
+
+* https://github.com/insin/react-maskedinput
+* https://github.com/sanniassin/react-input-mask
+
+## Всячина
+
 * http://bokuweb.github.io/react-sortable-pane/
 * https://github.com/vn38minhtran/react-progress-bar-plus
 
