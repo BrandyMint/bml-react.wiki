@@ -11,7 +11,11 @@
 * mixing со стратегиями- https://github.com/jurassix/react-validation-mixin
 * https://github.com/heilhead/react-bootstrap-validation - 41 stars
 * https://github.com/gcanti/tcomb-form/blob/master/GUIDE.md#refinements 762 stars
-* 
+* json form (winter fall)
+
+## Slider
+
+* http://webrafter.com/opensource/react-slick
 
 ## Схемы
 
