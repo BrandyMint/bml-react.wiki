@@ -48,6 +48,7 @@
 
 ## Таблицы
 
+* https://github.com/AllenFang/react-bootstrap-table
 * http://allenfang.github.io/react-bootstrap-table/
 
 ## Layouts
