@@ -15,6 +15,7 @@
 
 ## UI
 
+* https://github.com/ipselon/structor
 * http://topcoat.io/topcoat/#textarea
 
 ## Slider
