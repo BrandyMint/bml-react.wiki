@@ -10,6 +10,8 @@
 * механизм работы с input-ами без переопределения- https://github.com/react-component/form - 33 stars
 * mixing со стратегиями- https://github.com/jurassix/react-validation-mixin
 * https://github.com/heilhead/react-bootstrap-validation - 41 stars
+* https://github.com/gcanti/tcomb-form/blob/master/GUIDE.md#refinements 762 stars
+* 
 
 ## Схемы
 
