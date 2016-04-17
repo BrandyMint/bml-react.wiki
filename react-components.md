@@ -39,3 +39,9 @@
 ## Таблицы
 
 * http://allenfang.github.io/react-bootstrap-table/
+
+## Layouts
+
+* https://github.com/Zinggi/RLayout
+* https://github.com/tomkp/react-layout-pane
+* https://github.com/jsdf/react-layout
