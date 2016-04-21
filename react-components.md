@@ -58,3 +58,4 @@
 * https://github.com/Zinggi/RLayout
 * https://github.com/tomkp/react-layout-pane
 * https://github.com/jsdf/react-layout
+* https://github.com/rofrischmann/react-layout-components (96 stars)
